@@ -1,0 +1,24 @@
+{
+  "name": "Noxen Studio Digital",
+  "theme": "noxen",
+  "menu": "Menu",
+  "description": "Android game publishing and custom software development.",
+  "navigation": [
+    {
+      "label": "Publishing",
+      "href": "/publishing/"
+    },
+    {
+      "label": "Development",
+      "href": "/development/"
+    },
+    {
+      "label": "Company",
+      "href": "/company/"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact/"
+    }
+  ]
+}
