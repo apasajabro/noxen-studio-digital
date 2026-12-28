@@ -1,7 +1,8 @@
 ---
+import { sitePath } from '../lib/site-path';
 import Site from '../layouts/Site.astro';
 
 ---
 <Site title="Company">
-<article class="article"><h1>Noxen Studio Digital</h1><p class="lead">Android game publishing and custom software development.</p><h2>How we approach Android projects</h2><p>Prototype key interactions, define user flows and test release builds on Android phones.</p><p>Prepare puzzle and casual game builds, review onboarding and assemble store assets and release notes.</p><a class="button" href="/contact/">Contact the company</a></article>
+<article class="article"><h1>Noxen Studio Digital</h1><p class="lead">Android game publishing and custom software development.</p><h2>How we approach Android projects</h2><p>Prototype key interactions, define user flows and test release builds on Android phones.</p><p>Prepare puzzle and casual game builds, review onboarding and assemble store assets and release notes.</p><a class="button" href={sitePath('/contact/')}>Contact the company</a></article>
 </Site>
