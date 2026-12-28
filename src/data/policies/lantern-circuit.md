@@ -22,4 +22,4 @@ Saved data remains on your device until you delete it. **Settings → Reset prog
 
 ## Privacy inquiries
 
-See the [Noxen Studio Digital contact page](../../contact/) for updates to the publisher's contact information.
+The temporary address for privacy inquiries is `support@example.com` (placeholder). A monitored privacy address will be added before submission to Google Play. See the [Noxen Studio Digital contact page](../../contact/) for updates.
